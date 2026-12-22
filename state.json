@@ -269,6 +269,8 @@
     },
     "cgu-noticias": {
       "seenIds": [
+        "cgu-noticias-CBMi2AFBVV95cUxNcXJxZndrSGdnWkJVT0JKS2NsRDNoQkpjc2ZYbW1XamhORlpORC1qd0thQTFJQzRhanRQR3c2NVkyNVNDUDhqQ0ZkSlA2Q0lKNUJ4RkVzbkp0cm5mSktjR1pJZDFiTW90UUhLZ21jZEtMd0ZLSGs1RVlFRW92dWZIMGREOUVaOFZCd0QtdWJwYlFkUXV2ZHpCUWt0cnlVZThaUHhISV9xNHZQa1I4MFIyeF9oaGNxUUNRSmxtNGRqdFMxMUwwcEl2b2JWTEc4RTY5bzhuTlU0amY",
+        "cgu-noticias-CBMihwJBVV95cUxORDdxSFY4V21abjZJUXlqc2o5cVFIcWhFdHE3YXlkZWlvbi1vRGxuSThtNHhLS1ZWeXBjZjcxclJBYlMzOHZoWDZSUFJWVUFBcXprcjMzaW9pODB0OUFodk8tMVg2LUdqZ0lPcUV2djNmSkJGR2l5T09hMXNKNGVnTE1PX2tSeEE1SHhsTGVsQUZzS19tMHlINzB2TUJlSzRSMjJpd0IxZ3JGNW16Tll6dDRGVlAyZHlMRFhmcDJKR0F6YVlCZEJPazA1MTJtUy1sY0lVcjFzZnhIbTdIRmdmSmhYUkQ4dUMxQ1VhNkZ5ODFaOGM0aUFCbVpJUVRnelFuMzdsY041UQ",
         "cgu-noticias-CBMiygFBVV95cUxNRUNDMEgtQ05NSDJjLXBtbXFkTTlUaG1aaHJIX0VHR0dEMC16Z2JqTmZfMlVmQWt5T3owV0NfcXZhcTdlOVdRS3hrM0M4LTNDN2h5R2ZSM3RQeHdBX2V1cVJTLTc4ZHZ6VFF2aExWSmZ4TGk1WGczSEZYU2JlVW5mRFdkWFExT21WWGdQeUYxWVNvbjFTTmFiVThRY0FyZm4wNk5JRHR0OFVBVW1jcEF1SG9aWGNCdDF0d2ZRSzJTMVRPYU53MWItalpn",
         "cgu-noticias-CBMiywJBVV95cUxQMVR0ZXdyeVlnLWhiekFTWVdSUGl5VmZ4a2NwcE5qZ1lMVksyTEtXdEs3MG5QMnV5SFAzbjlDdm5RVWlUTjJYRFlaZlBIUzlJMjFjX2RlOWRndnZ1bEFLWl9zMFl4elkyd2dhMnZHMVVNel8xRmRpUWdPeEF5eDJEa0Z5bjRKS0NCSFpKT1cwb2V1WnJXWHR4a20wVU1DRHJLekR3YnBMVDJjSFlkSWUxNHVBbHU4TnpJMkdUZFVKNGtoMXg1SU4yWFVNaW1OTW5pWU9kZi1XNm1KN1F6dUk2TnhrSFRmaGtFWklDMXduUGRZUm40R09oTDBJYWZVRERmaGZoUnF4YXh0NHdJenhTakVXTG5YLUJJa2lGZE9zUTNQNUFna19MeHVRbVVKSXZ4eWNYRHVIVFBpdmVfNTB0dDFDZnZ4OHdYbXNz",
         "cgu-noticias-CBMi1AFBVV95cUxNNUozX1BMXzVWWXg3Tm1IMEdTd0pEaWNzS0ZNT3hVNHJYd0lGM2cybzNjQlNLMjkteG9PV21jMFFYQU02N1FYdnlJdHA2ZDAxYUJCY1ZBb3kySlgxdXhGbkpSZ0NHUktkZlRoWUxqNUFlaHJZMUZfbHdDeEptWFp2SWJrYThHWkk5QVdWRWJrLWRpa1dGMnI5N0t1OXZ0R2lBQkhzV3FKOUw2LXpzOHFuQnNsbHRZbWdnZ1FzUjNjUGxBNWY3aHQzWHdtSktsNUUxcDJjVQ",
@@ -466,13 +468,18 @@
         "cgu-noticias-CBMi2gFBVV95cUxONDlDRkJVbFVjQ3puUlZWVnVKcHUydzR5bEdOS3FuSVc3YndhNUlXQTN3dW5UVVBqeU9PM2N2ZkxmUUVJNTVPNmpGcVhHYWJFVHVyWkc3bElwR0hoZ0V5SGN3VXd5S3VwSTVzSThBSmM1M1FXZVZ3VHRPNHM4WEp0WWctbGIyajVZM2RGc2ZSUVFTcXZKV1NaNnh6R2tualBpNlIzR2c4X0Y0MkhuQU9memtuNkJZdVJoQkVkRkpuWGtwQ0Vld0kwVjBiRHBESG1pNC1QeXcyb3Q1UQ",
         "cgu-noticias-CBMi5AFBVV95cUxQNkw4VW1lVTVyWFR4MVpjbmRPOE1CTEIxN1Itb3VEdThZbnp6eDhnbTZqVm5hSGhwbUZwOEtjZHBxUnZRdkc4TFlXR2M3OXEwaHo2TXBQcTBneU83X0VkYXV0NEtQTU9lVFVKWEpQc3MxQ3YxWC0ta2dFYmtRVVJwcTZZNHFxcllYTUpBdEtfUzlPZWpEeVJLemkwcWhzbTFrdXpTQ0pzMkd1b09mNjhWM09HNTJ6NGNlRkgzN0Y0bzViV0ZaUGVTTkVZdFE0TDFhV2R5T0hlLTZKZEsxS0hOLVVuR1A",
         "cgu-noticias-CBMi3AFBVV95cUxQRVd1TGpUMGhPUUhPSUJ2Y2J5VXN1QlVjdlBZZGJOTXA1S0x5M29CXzJWb0NtbnFiLWxoNTB1M29qMW8tRF9fYXRhMVJKNnpyMXRMOTNmMExaVllEUXFXb3FRVUJwcGlwWFE5ekdLYUJCX2Jaa3ZrSjdWWnktSW5hOEVtSHVIRU5hUEgwY25jMThsUjJqSGtOT24wY09sdmJrZF9ibXphLTVmLTRSd0dkZlh2WW5GWlI3c1d2eEpKMHB3eFEtbk9CN1pSNV9zZVl6MzNBdVZuRFJ1M0Vu",
-        "cgu-noticias-CBMiWkFVX3lxTE5OS0hoSlJXTy04TjF6SmNnLW9WQ0dfbHUxNllTSXNtdXM3U0ZmV2ZuRHRSMW9sNnB0ZzJqOEZJajc3Y0g2SlhTZWZFNkRiNF9maEtyUzFXdVFPZw",
-        "cgu-noticias-CBMihAFBVV95cUxOWkRrWXRaMjNvaWtkNjNaNVFNcS10RHhBTWpma2NhSGRwcVdCaExjcEo0YkdZdmxVMWdydVNnRGwwNVBsSHdKY1FyRTVUdGV0dFd0QXo0NUJHTkpxV1dEMVpjemRnNi1fcnlTS0dFNnhLckk2RDdtRGJ6V3UzT1BQRFVKM18",
-        "cgu-noticias-CBMivgJBVV95cUxQOVp5aWIzMGV6Z1NtOHZLYWw3aFM4WUtJZU9FS3RBTF9rUUFuTEh6TGVuRFRFbWFuTFFhVm1sRDRTa05oUGpFMkx3RmJMc1dZcXJ2OEpOQW0tOEhhSlNfVE50RjNXTEYzRkxfdWlmU2x0MENZQjlCdVBPN0xkZXpXNUxmQm90Q1VuNHJET0U2T1VYNmJoVjJub01ZUVZfTmQyQ3QwWi1jQWJNWmFmUmVCeVNTa1l6dUstSEh3R1RKT0lBdF9MZXo4a0t5bi1Ddzd4TjY1aC12TnVVYno2YWVJUy1lcEk0SDJOYjZVSXB1UENYSFROZ0RhY083NjJkdTBaOHVnc1NBOXZONm0wRVM3RlJiUGtLNGpZaDR1OVV1NXVfRlVFSGNXODlFZVhYbkN3cnFTMTFXRUFPbHhYWWc"
+        "cgu-noticias-CBMiWkFVX3lxTE5OS0hoSlJXTy04TjF6SmNnLW9WQ0dfbHUxNllTSXNtdXM3U0ZmV2ZuRHRSMW9sNnB0ZzJqOEZJajc3Y0g2SlhTZWZFNkRiNF9maEtyUzFXdVFPZw"
       ]
     },
     "cgu-base-conhecimento": {
       "seenIds": [
+        "cgu-base-conhecimento-https://basedeconhecimento.cgu.gov.br/handle/1/23638",
+        "cgu-base-conhecimento-https://basedeconhecimento.cgu.gov.br/handle/1/23637",
+        "cgu-base-conhecimento-https://basedeconhecimento.cgu.gov.br/handle/1/23633",
+        "cgu-base-conhecimento-https://basedeconhecimento.cgu.gov.br/handle/1/23634",
+        "cgu-base-conhecimento-https://basedeconhecimento.cgu.gov.br/handle/1/23636",
+        "cgu-base-conhecimento-https://basedeconhecimento.cgu.gov.br/handle/1/23632",
+        "cgu-base-conhecimento-https://basedeconhecimento.cgu.gov.br/handle/1/23635",
         "cgu-base-conhecimento-https://basedeconhecimento.cgu.gov.br/handle/1/23630",
         "cgu-base-conhecimento-https://basedeconhecimento.cgu.gov.br/handle/1/23623",
         "cgu-base-conhecimento-https://basedeconhecimento.cgu.gov.br/handle/1/23624",
@@ -617,32 +624,40 @@
   },
   "feedItems": [
     {
-      "id": "cgu-noticias-CBMiygFBVV95cUxNRUNDMEgtQ05NSDJjLXBtbXFkTTlUaG1aaHJIX0VHR0dEMC16Z2JqTmZfMlVmQWt5T3owV0NfcXZhcTdlOVdRS3hrM0M4LTNDN2h5R2ZSM3RQeHdBX2V1cVJTLTc4ZHZ6VFF2aExWSmZ4TGk1WGczSEZYU2JlVW5mRFdkWFExT21WWGdQeUYxWVNvbjFTTmFiVThRY0FyZm4wNk5JRHR0OFVBVW1jcEF1SG9aWGNCdDF0d2ZRSzJTMVRPYU53MWItalpn",
+      "id": "cgu-noticias-CBMi2AFBVV95cUxNcXJxZndrSGdnWkJVT0JKS2NsRDNoQkpjc2ZYbW1XamhORlpORC1qd0thQTFJQzRhanRQR3c2NVkyNVNDUDhqQ0ZkSlA2Q0lKNUJ4RkVzbkp0cm5mSktjR1pJZDFiTW90UUhLZ21jZEtMd0ZLSGs1RVlFRW92dWZIMGREOUVaOFZCd0QtdWJwYlFkUXV2ZHpCUWt0cnlVZThaUHhISV9xNHZQa1I4MFIyeF9oaGNxUUNRSmxtNGRqdFMxMUwwcEl2b2JWTEc4RTY5bzhuTlU0amY",
+      "title": "CGU — Notícias (via Google News): CGU lança novo guia para fortalecer a integridade e a governança nas empresas estatais - www.gov.br",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcXJxZndrSGdnWkJVT0JKS2NsRDNoQkpjc2ZYbW1XamhORlpORC1qd0thQTFJQzRhanRQR3c2NVkyNVNDUDhqQ0ZkSlA2Q0lKNUJ4RkVzbkp0cm5mSktjR1pJZDFiTW90UUhLZ21jZEtMd0ZLSGs1RVlFRW92dWZIMGREOUVaOFZCd0QtdWJwYlFkUXV2ZHpCUWt0cnlVZThaUHhISV9xNHZQa1I4MFIyeF9oaGNxUUNRSmxtNGRqdFMxMUwwcEl2b2JWTEc4RTY5bzhuTlU0amY?oc=5",
+      "content": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcXJxZndrSGdnWkJVT0JKS2NsRDNoQkpjc2ZYbW1XamhORlpORC1qd0thQTFJQzRhanRQR3c2NVkyNVNDUDhqQ0ZkSlA2Q0lKNUJ4RkVzbkp0cm5mSktjR1pJZDFiTW90UUhLZ21jZEtMd0ZLSGs1RVlFRW92dWZIMGREOUVaOFZCd0QtdWJwYlFkUXV2ZHpCUWt0cnlVZThaUHhISV9xNHZQa1I4MFIyeF9oaGNxUUNRSmxtNGRqdFMxMUwwcEl2b2JWTEc4RTY5bzhuTlU0amY?oc=5\" target=\"_blank\">CGU lança novo guia para fortalecer a integridade e a governança nas empresas estatais</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.gov.br</font>",
+      "date": "2026-12-21T19:59:43.000Z",
+      "author": "CGU — Notícias (via Google News)"
+    },
+    {
       "title": "CGU — Notícias (via Google News): CGU de Portas Abertas” é lançado em evento com estudantes universitários — Controladoria-Geral da União - www.gov.br",
+      "id": "cgu-noticias-CBMiygFBVV95cUxNRUNDMEgtQ05NSDJjLXBtbXFkTTlUaG1aaHJIX0VHR0dEMC16Z2JqTmZfMlVmQWt5T3owV0NfcXZhcTdlOVdRS3hrM0M4LTNDN2h5R2ZSM3RQeHdBX2V1cVJTLTc4ZHZ6VFF2aExWSmZ4TGk1WGczSEZYU2JlVW5mRFdkWFExT21WWGdQeUYxWVNvbjFTTmFiVThRY0FyZm4wNk5JRHR0OFVBVW1jcEF1SG9aWGNCdDF0d2ZRSzJTMVRPYU53MWItalpn",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRUNDMEgtQ05NSDJjLXBtbXFkTTlUaG1aaHJIX0VHR0dEMC16Z2JqTmZfMlVmQWt5T3owV0NfcXZhcTdlOVdRS3hrM0M4LTNDN2h5R2ZSM3RQeHdBX2V1cVJTLTc4ZHZ6VFF2aExWSmZ4TGk1WGczSEZYU2JlVW5mRFdkWFExT21WWGdQeUYxWVNvbjFTTmFiVThRY0FyZm4wNk5JRHR0OFVBVW1jcEF1SG9aWGNCdDF0d2ZRSzJTMVRPYU53MWItalpn?oc=5",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNRUNDMEgtQ05NSDJjLXBtbXFkTTlUaG1aaHJIX0VHR0dEMC16Z2JqTmZfMlVmQWt5T3owV0NfcXZhcTdlOVdRS3hrM0M4LTNDN2h5R2ZSM3RQeHdBX2V1cVJTLTc4ZHZ6VFF2aExWSmZ4TGk1WGczSEZYU2JlVW5mRFdkWFExT21WWGdQeUYxWVNvbjFTTmFiVThRY0FyZm4wNk5JRHR0OFVBVW1jcEF1SG9aWGNCdDF0d2ZRSzJTMVRPYU53MWItalpn?oc=5\" target=\"_blank\">CGU de Portas Abertas” é lançado em evento com estudantes universitários — Controladoria-Geral da União</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.gov.br</font>",
       "date": "2026-12-21T13:35:00.000Z",
       "author": "CGU — Notícias (via Google News)"
     },
     {
-      "id": "cgu-noticias-CBMiywJBVV95cUxQMVR0ZXdyeVlnLWhiekFTWVdSUGl5VmZ4a2NwcE5qZ1lMVksyTEtXdEs3MG5QMnV5SFAzbjlDdm5RVWlUTjJYRFlaZlBIUzlJMjFjX2RlOWRndnZ1bEFLWl9zMFl4elkyd2dhMnZHMVVNel8xRmRpUWdPeEF5eDJEa0Z5bjRKS0NCSFpKT1cwb2V1WnJXWHR4a20wVU1DRHJLekR3YnBMVDJjSFlkSWUxNHVBbHU4TnpJMkdUZFVKNGtoMXg1SU4yWFVNaW1OTW5pWU9kZi1XNm1KN1F6dUk2TnhrSFRmaGtFWklDMXduUGRZUm40R09oTDBJYWZVRERmaGZoUnF4YXh0NHdJenhTakVXTG5YLUJJa2lGZE9zUTNQNUFna19MeHVRbVVKSXZ4eWNYRHVIVFBpdmVfNTB0dDFDZnZ4OHdYbXNz",
       "title": "CGU — Notícias (via Google News): INSS alcança nível 3 de maturidade em integridade pública com assessoramento da CGU - Governo Federal",
+      "id": "cgu-noticias-CBMiywJBVV95cUxQMVR0ZXdyeVlnLWhiekFTWVdSUGl5VmZ4a2NwcE5qZ1lMVksyTEtXdEs3MG5QMnV5SFAzbjlDdm5RVWlUTjJYRFlaZlBIUzlJMjFjX2RlOWRndnZ1bEFLWl9zMFl4elkyd2dhMnZHMVVNel8xRmRpUWdPeEF5eDJEa0Z5bjRKS0NCSFpKT1cwb2V1WnJXWHR4a20wVU1DRHJLekR3YnBMVDJjSFlkSWUxNHVBbHU4TnpJMkdUZFVKNGtoMXg1SU4yWFVNaW1OTW5pWU9kZi1XNm1KN1F6dUk2TnhrSFRmaGtFWklDMXduUGRZUm40R09oTDBJYWZVRERmaGZoUnF4YXh0NHdJenhTakVXTG5YLUJJa2lGZE9zUTNQNUFna19MeHVRbVVKSXZ4eWNYRHVIVFBpdmVfNTB0dDFDZnZ4OHdYbXNz",
       "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQMVR0ZXdyeVlnLWhiekFTWVdSUGl5VmZ4a2NwcE5qZ1lMVksyTEtXdEs3MG5QMnV5SFAzbjlDdm5RVWlUTjJYRFlaZlBIUzlJMjFjX2RlOWRndnZ1bEFLWl9zMFl4elkyd2dhMnZHMVVNel8xRmRpUWdPeEF5eDJEa0Z5bjRKS0NCSFpKT1cwb2V1WnJXWHR4a20wVU1DRHJLekR3YnBMVDJjSFlkSWUxNHVBbHU4TnpJMkdUZFVKNGtoMXg1SU4yWFVNaW1OTW5pWU9kZi1XNm1KN1F6dUk2TnhrSFRmaGtFWklDMXduUGRZUm40R09oTDBJYWZVRERmaGZoUnF4YXh0NHdJenhTakVXTG5YLUJJa2lGZE9zUTNQNUFna19MeHVRbVVKSXZ4eWNYRHVIVFBpdmVfNTB0dDFDZnZ4OHdYbXNz?oc=5",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMiywJBVV95cUxQMVR0ZXdyeVlnLWhiekFTWVdSUGl5VmZ4a2NwcE5qZ1lMVksyTEtXdEs3MG5QMnV5SFAzbjlDdm5RVWlUTjJYRFlaZlBIUzlJMjFjX2RlOWRndnZ1bEFLWl9zMFl4elkyd2dhMnZHMVVNel8xRmRpUWdPeEF5eDJEa0Z5bjRKS0NCSFpKT1cwb2V1WnJXWHR4a20wVU1DRHJLekR3YnBMVDJjSFlkSWUxNHVBbHU4TnpJMkdUZFVKNGtoMXg1SU4yWFVNaW1OTW5pWU9kZi1XNm1KN1F6dUk2TnhrSFRmaGtFWklDMXduUGRZUm40R09oTDBJYWZVRERmaGZoUnF4YXh0NHdJenhTakVXTG5YLUJJa2lGZE9zUTNQNUFna19MeHVRbVVKSXZ4eWNYRHVIVFBpdmVfNTB0dDFDZnZ4OHdYbXNz?oc=5\" target=\"_blank\">INSS alcança nível 3 de maturidade em integridade pública com assessoramento da CGU</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Governo Federal</font>",
       "date": "2026-12-21T13:21:00.000Z",
       "author": "CGU — Notícias (via Google News)"
     },
     {
-      "id": "cgu-noticias-CBMi1AFBVV95cUxNNUozX1BMXzVWWXg3Tm1IMEdTd0pEaWNzS0ZNT3hVNHJYd0lGM2cybzNjQlNLMjkteG9PV21jMFFYQU02N1FYdnlJdHA2ZDAxYUJCY1ZBb3kySlgxdXhGbkpSZ0NHUktkZlRoWUxqNUFlaHJZMUZfbHdDeEptWFp2SWJrYThHWkk5QVdWRWJrLWRpa1dGMnI5N0t1OXZ0R2lBQkhzV3FKOUw2LXpzOHFuQnNsbHRZbWdnZ1FzUjNjUGxBNWY3aHQzWHdtSktsNUUxcDJjVQ",
       "title": "CGU — Notícias (via Google News): INSS alcança nível 3 de maturidade em integridade pública com assessoramento da CGU - www.gov.br",
+      "id": "cgu-noticias-CBMi1AFBVV95cUxNNUozX1BMXzVWWXg3Tm1IMEdTd0pEaWNzS0ZNT3hVNHJYd0lGM2cybzNjQlNLMjkteG9PV21jMFFYQU02N1FYdnlJdHA2ZDAxYUJCY1ZBb3kySlgxdXhGbkpSZ0NHUktkZlRoWUxqNUFlaHJZMUZfbHdDeEptWFp2SWJrYThHWkk5QVdWRWJrLWRpa1dGMnI5N0t1OXZ0R2lBQkhzV3FKOUw2LXpzOHFuQnNsbHRZbWdnZ1FzUjNjUGxBNWY3aHQzWHdtSktsNUUxcDJjVQ",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNUozX1BMXzVWWXg3Tm1IMEdTd0pEaWNzS0ZNT3hVNHJYd0lGM2cybzNjQlNLMjkteG9PV21jMFFYQU02N1FYdnlJdHA2ZDAxYUJCY1ZBb3kySlgxdXhGbkpSZ0NHUktkZlRoWUxqNUFlaHJZMUZfbHdDeEptWFp2SWJrYThHWkk5QVdWRWJrLWRpa1dGMnI5N0t1OXZ0R2lBQkhzV3FKOUw2LXpzOHFuQnNsbHRZbWdnZ1FzUjNjUGxBNWY3aHQzWHdtSktsNUUxcDJjVQ?oc=5",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNUozX1BMXzVWWXg3Tm1IMEdTd0pEaWNzS0ZNT3hVNHJYd0lGM2cybzNjQlNLMjkteG9PV21jMFFYQU02N1FYdnlJdHA2ZDAxYUJCY1ZBb3kySlgxdXhGbkpSZ0NHUktkZlRoWUxqNUFlaHJZMUZfbHdDeEptWFp2SWJrYThHWkk5QVdWRWJrLWRpa1dGMnI5N0t1OXZ0R2lBQkhzV3FKOUw2LXpzOHFuQnNsbHRZbWdnZ1FzUjNjUGxBNWY3aHQzWHdtSktsNUUxcDJjVQ?oc=5\" target=\"_blank\">INSS alcança nível 3 de maturidade em integridade pública com assessoramento da CGU</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">www.gov.br</font>",
       "date": "2026-12-21T13:18:24.000Z",
       "author": "CGU — Notícias (via Google News)"
     },
     {
-      "id": "cgu-noticias-CBMi9wFBVV95cUxOV0lPb3FQWGwwR19mdTZYekhzdDZHNnVNTlVILU1pVTFvMXNsNlpKQzF1Z2VOSzZNeC1KM1dLNzdTU05ZUkZ4d003X3A3SGpEQ3RQMmpRXzJjWWcyTDNoeUZRZG9Pd3lBYVFxRnF1UlhMRTVWTXNVSVlLUXEzS1d0OTVFWVlNSEhHb05GcUJBaUNocEhrVkgxRUlrSzFSLXBpcUZPSFoyaENjamphRThrNDFhTjdlbHlRS0dKSnZOUFNfRnktSDVYYXRhX0ozSnBQOGxNQUFuQXNLcnNfb19oRWtUM2l3ZDhWSVNrLUNwSTZoWXMwcVBv",
       "title": "CGU — Notícias (via Google News): CGU e PF apuram possíveis irregularidades na aplicação de recursos federais da saúde infantil em Boa Vista (RR) - Governo Federal",
+      "id": "cgu-noticias-CBMi9wFBVV95cUxOV0lPb3FQWGwwR19mdTZYekhzdDZHNnVNTlVILU1pVTFvMXNsNlpKQzF1Z2VOSzZNeC1KM1dLNzdTU05ZUkZ4d003X3A3SGpEQ3RQMmpRXzJjWWcyTDNoeUZRZG9Pd3lBYVFxRnF1UlhMRTVWTXNVSVlLUXEzS1d0OTVFWVlNSEhHb05GcUJBaUNocEhrVkgxRUlrSzFSLXBpcUZPSFoyaENjamphRThrNDFhTjdlbHlRS0dKSnZOUFNfRnktSDVYYXRhX0ozSnBQOGxNQUFuQXNLcnNfb19oRWtUM2l3ZDhWSVNrLUNwSTZoWXMwcVBv",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV0lPb3FQWGwwR19mdTZYekhzdDZHNnVNTlVILU1pVTFvMXNsNlpKQzF1Z2VOSzZNeC1KM1dLNzdTU05ZUkZ4d003X3A3SGpEQ3RQMmpRXzJjWWcyTDNoeUZRZG9Pd3lBYVFxRnF1UlhMRTVWTXNVSVlLUXEzS1d0OTVFWVlNSEhHb05GcUJBaUNocEhrVkgxRUlrSzFSLXBpcUZPSFoyaENjamphRThrNDFhTjdlbHlRS0dKSnZOUFNfRnktSDVYYXRhX0ozSnBQOGxNQUFuQXNLcnNfb19oRWtUM2l3ZDhWSVNrLUNwSTZoWXMwcVBv?oc=5",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxOV0lPb3FQWGwwR19mdTZYekhzdDZHNnVNTlVILU1pVTFvMXNsNlpKQzF1Z2VOSzZNeC1KM1dLNzdTU05ZUkZ4d003X3A3SGpEQ3RQMmpRXzJjWWcyTDNoeUZRZG9Pd3lBYVFxRnF1UlhMRTVWTXNVSVlLUXEzS1d0OTVFWVlNSEhHb05GcUJBaUNocEhrVkgxRUlrSzFSLXBpcUZPSFoyaENjamphRThrNDFhTjdlbHlRS0dKSnZOUFNfRnktSDVYYXRhX0ozSnBQOGxNQUFuQXNLcnNfb19oRWtUM2l3ZDhWSVNrLUNwSTZoWXMwcVBv?oc=5\" target=\"_blank\">CGU e PF apuram possíveis irregularidades na aplicação de recursos federais da saúde infantil em Boa Vista (RR)</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Governo Federal</font>",
       "date": "2026-12-21T12:15:57.000Z",
@@ -977,8 +992,8 @@
       "author": "CGU — Notícias (via Google News)"
     },
     {
-      "id": "cgu-base-conhecimento-https://basedeconhecimento.cgu.gov.br/handle/1/23624",
       "title": "CGU — Base de Conhecimento: Processo Administrativo de Responsabilização n. 00190.106418/2026-87",
+      "id": "cgu-base-conhecimento-https://basedeconhecimento.cgu.gov.br/handle/1/23624",
       "link": "https://basedeconhecimento.cgu.gov.br/handle/1/23624",
       "content": "<p>dc.title: Processo Administrativo de Responsabilização n. 00190.106418/2026-87</p><p>dc.contributor.author: Brasil. Controladoria-Geral da União (CGU). Secretaria de Integridade Privada (SIPRI). Diretoria de Responsabilização de Entes Privados (DIREP)</p><p>dc.description.abstract: Apuração de possível responsabilidade administrativa da Tritec Industrial de Plásticos Ltda. (CNPJ 11.490.214/0001-00). Termo de compromisso celebrado no âmbito do PAR-RFB n. 0920.727021/2024-23.</p>",
       "date": "2026-12-11T00:00:00.000Z",
@@ -1405,14 +1420,6 @@
       "id": "cgu-noticias-CBMi5AFBVV95cUxQVU0xWXFiRUcxVnl5V3FaeVVFdk4zQUc1MEJ6Tk9ka3AyM1k2SlZ5MUNNV28xOE5ULVp5cHZXeUFBQ1lxVk1CN1lpRUZFLUp5V2JxMW5wWE1yMi1Cc0xKMi1TMk1halk1OVRuTzdrWlBpUU4xQmZpYWR4REpDNEN2WGtmbzhhNm9SR05MaTNNNUlqTVBwQVJmZktOMnMtaFc3Vk5YaU5nS0hDc2lRdHRJOElhM181NTNnc3dfZnhTbnRzUS1kRmZRdU5DNDZkUUpVSUtWdGZ2X3N5Q1h2ZTY5M2g2Z1I",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVU0xWXFiRUcxVnl5V3FaeVVFdk4zQUc1MEJ6Tk9ka3AyM1k2SlZ5MUNNV28xOE5ULVp5cHZXeUFBQ1lxVk1CN1lpRUZFLUp5V2JxMW5wWE1yMi1Cc0xKMi1TMk1halk1OVRuTzdrWlBpUU4xQmZpYWR4REpDNEN2WGtmbzhhNm9SR05MaTNNNUlqTVBwQVJmZktOMnMtaFc3Vk5YaU5nS0hDc2lRdHRJOElhM181NTNnc3dfZnhTbnRzUS1kRmZRdU5DNDZkUUpVSUtWdGZ2X3N5Q1h2ZTY5M2g2Z1I?oc=5",
       "content": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVU0xWXFiRUcxVnl5V3FaeVVFdk4zQUc1MEJ6Tk9ka3AyM1k2SlZ5MUNNV28xOE5ULVp5cHZXeUFBQ1lxVk1CN1lpRUZFLUp5V2JxMW5wWE1yMi1Cc0xKMi1TMk1halk1OVRuTzdrWlBpUU4xQmZpYWR4REpDNEN2WGtmbzhhNm9SR05MaTNNNUlqTVBwQVJmZktOMnMtaFc3Vk5YaU5nS0hDc2lRdHRJOElhM181NTNnc3dfZnhTbnRzUS1kRmZRdU5DNDZkUUpVSUtWdGZ2X3N5Q1h2ZTY5M2g2Z1I?oc=5\" target=\"_blank\">CGU institui política de governança para soluções de inteligência artificial e ciência de dados</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Governo Federal</font>",
-      "date": "2026-12-04T21:00:58.000Z",
-      "author": "CGU — Notícias (via Google News)"
-    },
-    {
-      "title": "CGU — Notícias (via Google News): CGU institui política de governança para soluções de inteligência artificial e ciência de dados - GOV.BR",
-      "id": "cgu-noticias-CBMi5wFBVV95cUxNZEVuNVBZaF9uMURHMUFsWHZQcDV1REJVSkRxQkt4dnVDMVF4YzJyQXVUcUFJbEI3R2tWcmdhUm9oX0NxLXZBZ1UycTNxbXdWaW1lbENWZGt3YmhDQUFmTlNJNEtmWjBpZ0tUeXNrSWNpRXNUeUkwcjBoYU1OR0NwdHVXcWZqQTdfWnFRazl3VW5SVjFDeWM1ekFybFE5ZnBRNzNmbUNKZTh4Y29RcjNYZ1o1OUVONGQyVnloNUw4bXNoWmU1NW9ZX3BrY3ctc0FpanY5WEwxWnBYQzFLSzh3Y2tJX1pRQmc",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZEVuNVBZaF9uMURHMUFsWHZQcDV1REJVSkRxQkt4dnVDMVF4YzJyQXVUcUFJbEI3R2tWcmdhUm9oX0NxLXZBZ1UycTNxbXdWaW1lbENWZGt3YmhDQUFmTlNJNEtmWjBpZ0tUeXNrSWNpRXNUeUkwcjBoYU1OR0NwdHVXcWZqQTdfWnFRazl3VW5SVjFDeWM1ekFybFE5ZnBRNzNmbUNKZTh4Y29RcjNYZ1o1OUVONGQyVnloNUw4bXNoWmU1NW9ZX3BrY3ctc0FpanY5WEwxWnBYQzFLSzh3Y2tJX1pRQmc?oc=5",
-      "content": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZEVuNVBZaF9uMURHMUFsWHZQcDV1REJVSkRxQkt4dnVDMVF4YzJyQXVUcUFJbEI3R2tWcmdhUm9oX0NxLXZBZ1UycTNxbXdWaW1lbENWZGt3YmhDQUFmTlNJNEtmWjBpZ0tUeXNrSWNpRXNUeUkwcjBoYU1OR0NwdHVXcWZqQTdfWnFRazl3VW5SVjFDeWM1ekFybFE5ZnBRNzNmbUNKZTh4Y29RcjNYZ1o1OUVONGQyVnloNUw4bXNoWmU1NW9ZX3BrY3ctc0FpanY5WEwxWnBYQzFLSzh3Y2tJX1pRQmc?oc=5\" target=\"_blank\">CGU institui política de governança para soluções de inteligência artificial e ciência de dados</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GOV.BR</font>",
       "date": "2026-12-04T21:00:58.000Z",
       "author": "CGU — Notícias (via Google News)"
     }
